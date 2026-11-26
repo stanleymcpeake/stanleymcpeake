@@ -1,16 +1,16 @@
-## Hi there 👋
+ <p align="center">
+  <strong>STANLEY MCPEAKE</strong>
+</p>
 
-<!--
-**stanleymcpeake/stanleymcpeake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Computer Science · Durham University</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Interested in software engineering, artificial intelligence, and the ways technology shapes society.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/stanleymcpeake/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://stanleymcpeake.com">Website</a> &nbsp;·&nbsp;
+  <a href="mailto:stanley@stanleymcpeake.com">Email</a>
+  
+</p>
